@@ -28,7 +28,6 @@ begin
      AppName= 'FrostedGlass';               // Names the INI file used by SaveForm/LoadForm.
 
   AppData:= TAppData.Create(AppName, '', MultiThreaded);
-  Application.MainFormOnTaskbar:= TRUE;
   AppData.CreateMainForm(TfrmMain, asFull);      // asFull: every switch is saved on close and restored at the next start
 
   { Optional: Via Autopilot, Claude can run/debug/test this program for you.
